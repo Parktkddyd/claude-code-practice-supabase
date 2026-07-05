@@ -1,0 +1,58 @@
+{
+  "agents": [
+    {
+      "id": "nextjs-supabase-expert",
+      "type": "custom",
+      "path": "./agents/nextjs-supabase-expert.md",
+      "enabled": true
+    },
+    {
+      "id": "notion-api-database-expert",
+      "type": "custom",
+      "path": "./agents/notion-api-database-expert.md",
+      "enabled": true
+    },
+    {
+      "id": "nextjs-app-developer",
+      "type": "custom",
+      "path": "./agents/dev/nextjs-app-developer.md",
+      "enabled": true
+    },
+    {
+      "id": "development-planner",
+      "type": "custom",
+      "path": "./agents/dev/development-planner.md",
+      "enabled": true
+    },
+    {
+      "id": "code-reviewer",
+      "type": "custom",
+      "path": "./agents/dev/code-reviewer.md",
+      "enabled": true
+    },
+    {
+      "id": "starter-cleaner",
+      "type": "custom",
+      "path": "./agents/dev/starter-cleaner.md",
+      "enabled": true
+    },
+    {
+      "id": "ui-markup-specialist",
+      "type": "custom",
+      "path": "./agents/dev/ui-markup-specialist.md",
+      "enabled": true
+    },
+    {
+      "id": "prd-generator",
+      "type": "custom",
+      "path": "./agents/docs/prd-generator.md",
+      "enabled": true
+    },
+    {
+      "id": "prd-validator",
+      "type": "custom",
+      "path": "./agents/docs/prd-validator.md",
+      "enabled": true
+    }
+  ]
+}
