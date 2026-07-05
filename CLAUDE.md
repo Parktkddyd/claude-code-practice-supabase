@@ -72,7 +72,7 @@ tsconfig.json               # TypeScript 설정 (@/* 경로 별칭)
   - `email` (text, NOT NULL)
   - `display_name`, `avatar_url` (nullable)
   - `created_at`, `updated_at` (타임스탐프)
-- **자동 트리거**: 
+- **자동 트리거**:
   - 새 사용자 생성 시 프로필 자동 생성
   - 프로필 업데이트 시 `updated_at` 자동 갱신
 
@@ -114,6 +114,7 @@ supabase migration push
 ## TypeScript 경로 별칭
 
 `@/*` = 프로젝트 루트 디렉토리
+
 - `@/components` - components 디렉토리
 - `@/lib` - lib 디렉토리
 - `@/app` - app 디렉토리
@@ -121,12 +122,14 @@ supabase migration push
 ## 환경 변수
 
 `.env.local` (커밋하지 않음):
+
 ```env
 NEXT_PUBLIC_SUPABASE_URL=<your-project-url>
 NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=<your-publishable-key>
 ```
 
 생성된 타입 업데이트:
+
 ```bash
 npx supabase gen types typescript --project-id <project-id> > lib/supabase/database.types.ts
 ```
@@ -142,6 +145,7 @@ npx supabase gen types typescript --project-id <project-id> > lib/supabase/datab
 ## 배포
 
 Vercel 배포 시:
+
 1. GitHub에 푸시
 2. Vercel 프로젝트 생성 및 연결
 3. 환경 변수 설정 (Supabase 통합으로 자동 가능)
